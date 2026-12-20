@@ -77,3 +77,4 @@ A two-direction traffic controller developed in **8051 Assembly** for the AT89C5
 - **16-bit CPU design:** datapath and control unit design using Quartus and the Altera DE2 FPGA board.
 - **YOLO traffic sign detection:** dataset preparation, model training, and evaluation with a teammate.
 
+
