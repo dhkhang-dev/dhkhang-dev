@@ -19,21 +19,41 @@ I enjoy working at the intersection of software and electronics, from developing
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 ![Assembly](https://img.shields.io/badge/Assembly-4A5568?style=for-the-badge)
 
-**Embedded systems and hardware**
+**Embedded systems and firmware**
 
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![AT89C51](https://img.shields.io/badge/AT89C51-135778?style=for-the-badge)
 ![STM32CubeIDE](https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge)
+![ST-LINK](https://img.shields.io/badge/ST--LINK-165671?style=for-the-badge)
 ![Keil](https://img.shields.io/badge/Keil-087E8B?style=for-the-badge)
+
+**Electronics and digital design**
+
+![LTspice](https://img.shields.io/badge/LTspice-9C2532?style=for-the-badge)
 ![Proteus](https://img.shields.io/badge/Proteus-174B7A?style=for-the-badge)
 ![Quartus](https://img.shields.io/badge/Quartus-0071C5?style=for-the-badge)
+![Altera DE2](https://img.shields.io/badge/Altera%20DE2-174B7A?style=for-the-badge)
 
-**Development and computer vision**
+**Operating systems and networking**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge)
 ![Linux](https://img.shields.io/badge/Linux-2C2D72?style=for-the-badge&logo=linux&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+
+**Development and AI assistants**
+
+![Git](https://img.shields.io/badge/Git-C44226?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-124D46?style=for-the-badge)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-146B59?style=for-the-badge)
+
+**Computer vision and machine learning**
+
+![YOLO](https://img.shields.io/badge/YOLO-5425A8?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-BE3D28?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-B74F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Roboflow](https://img.shields.io/badge/Roboflow-6246B5?style=for-the-badge)
+![Kaggle](https://img.shields.io/badge/Kaggle-036C96?style=for-the-badge&logo=kaggle&logoColor=white)
 
 ## 🚀 Featured projects
 
