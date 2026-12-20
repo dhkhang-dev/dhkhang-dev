@@ -22,7 +22,9 @@ I enjoy working at the intersection of software and electronics, from developing
 **Embedded systems and firmware**
 
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![AT89C51](https://img.shields.io/badge/AT89C51-135778?style=for-the-badge)
+![8051 (AT89C51)](https://img.shields.io/badge/8051%20%28AT89C51%29-135778?style=for-the-badge)
+![Intel 8086](https://img.shields.io/badge/Intel%208086-0068B5?style=for-the-badge&logo=intel&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-007C80?style=for-the-badge&logo=arduino&logoColor=white)
 ![STM32CubeIDE](https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge)
 ![ST-LINK](https://img.shields.io/badge/ST--LINK-165671?style=for-the-badge)
 ![Keil](https://img.shields.io/badge/Keil-087E8B?style=for-the-badge)
